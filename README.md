@@ -4,6 +4,8 @@
 [![Fuzz](https://github.com/timzifer/goprint/actions/workflows/fuzz.yml/badge.svg)](https://github.com/timzifer/goprint/actions/workflows/fuzz.yml)
 [![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/timzifer/goprint/badges/coverage.json)](https://github.com/timzifer/goprint/actions/workflows/ci.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/goprint.svg)](https://pkg.go.dev/github.com/timzifer/goprint)
+[![Release](https://img.shields.io/github/v/release/timzifer/goprint?filter=v*&include_prereleases)](https://github.com/timzifer/goprint/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/goprint)](go.mod)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Platform-independent printing for Go: one API for Linux/BSD, macOS and Windows,
